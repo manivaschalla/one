@@ -1,0 +1,38 @@
+.offer-popup {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 50;
+  width: min(320px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  padding: 20px;
+  border: 1px solid var(--line, #e9e7e1);
+  border-radius: 18px;
+  background: var(--paper, #fff);
+  color: var(--ink, #171a20);
+  box-shadow: 0 12px 40px #171a2033;
+}
+.offer-popup[hidden] { display: none; }
+.offer-popup .offer-close {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 24px;
+  line-height: 1;
+  padding: 5px;
+}
+.offer-kicker { color: var(--brand, #d65b43); font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; }
+.offer-title { font: 800 20px/1.2 Manrope, sans-serif; margin: 8px 20px 6px 0; }
+.offer-detail { font-size: 13px; margin: 0 0 12px; }
+.offer-code-label { display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 700; }
+.offer-code { width: 110px; min-width: 0; padding: 5px 8px; border: 1px dashed var(--brand, #d65b43); border-radius: 6px; background: transparent; color: inherit; font-weight: 800; }
+.offer-actions { display: flex; gap: 8px; margin-top: 12px; }
+.offer-actions button { border: 1px solid var(--line, #e9e7e1); border-radius: 20px; padding: 7px 12px; background: transparent; color: inherit; font-size: 12px; font-weight: 700; }
+.offer-actions .offer-copy { background: var(--brand, #d65b43); border-color: transparent; color: white; }
+.offer-status { display: block; font-size: 11px; }
+.offer-status:empty { display: none; }
+.offer-popup button:focus-visible, .offer-popup input:focus-visible { outline: 2px solid var(--brand, #d65b43); outline-offset: 2px; }
